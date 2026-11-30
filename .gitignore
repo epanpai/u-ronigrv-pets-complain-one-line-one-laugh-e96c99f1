@@ -3,4 +3,5 @@ out/
 competition.json
 quota.json
 kit.tar.gz
+kit/
 *.tar.gz
