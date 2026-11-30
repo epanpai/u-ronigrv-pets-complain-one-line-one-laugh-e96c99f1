@@ -1,5 +1,6 @@
 __pycache__/
 out/
 competition.json
+quota.json
 kit.tar.gz
 *.tar.gz
